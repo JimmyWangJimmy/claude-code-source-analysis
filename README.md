@@ -14,7 +14,7 @@
 
 ---
 
-**GitHub** → [github.com/TalentOS-AI/claude-code-source-analysis](https://github.com/TalentOS-AI/claude-code-source-analysis) — Star 支持一下
+**GitHub** → [github.com/JimmyWangJimmy/claude-code-source-analysis](https://github.com/JimmyWangJimmy/claude-code-source-analysis) — Star 支持一下
 
 ---
 
@@ -24,7 +24,6 @@
 
 本书仅用于教育与安全研究。原始源码版权归 Anthropic 所有。
 
-
 ---
 
-Maintained by [TalentOS](https://www.agentbay.asia) · 需要定制 Agent / 技能开发？[找我们定制 / Work with us](https://www.agentbay.asia/contact) · talentos@agentbay.asia
+Maintained by Jiaming Wang
